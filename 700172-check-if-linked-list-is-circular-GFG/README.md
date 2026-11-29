@@ -1,0 +1,3 @@
+# [Check if Linked List is Circular](https://www.geeksforgeeks.org/problems/circular-linked-list/1)
+## Easy
+Given the head of a singly linked list, returns true if the linked list is circular &amp; false if it is not circular. A linked list is called circular if it is not NULL terminated and all nodes are connected in the form of a cycle.&nbsp;Note: Linked list should not contain any inner loop and a empty linked list is always a circular linked list.Examples:Input: head = [2, 4, 6, 7, 5]Output: trueExplanation: As shown in figure the first and last node is connected, i.e. 5 --&gt; 2Input: head = [2, 4, 6, 7, 5, 1] Output: falseExplanation: As shown in figure this is not a circular linked list.
