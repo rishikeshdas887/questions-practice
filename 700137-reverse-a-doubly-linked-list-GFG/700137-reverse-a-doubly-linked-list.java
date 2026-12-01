@@ -15,17 +15,18 @@ class Solution {
     public Node reverse(Node head) {
         // code here
        Node curr = head;
-         Node newHead = head;
-
-         while (curr != null) {
-             Node temp = curr.prev;
-             curr.prev = curr.next;
-             curr.next = temp;
-
-             newHead = curr;      // jo bhi last process hoga wahi naya head
-             curr = curr.prev;    // purana next
-         }
-         return newHead;
+      Node newHead=head;
+      Node temp=null;
+      while(curr!=null){
+          temp=curr.prev;
+          curr.prev=curr.next;
+          curr.next=temp;
+          
+          newHead=curr;
+          curr =curr.prev;
+          
+      }
+      return newHead;
     }
 }
 
