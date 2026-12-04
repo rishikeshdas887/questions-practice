@@ -1,8 +1,8 @@
 {
   "codingninjas": {
-    "solved": 1,
+    "solved": 2,
     "easy": 0,
-    "medium": 1,
+    "medium": 2,
     "hard": 0,
     "unknown": 0,
     "shas": {
@@ -12,6 +12,13 @@
         "language": "Java",
         "submissionId": 295651558,
         "date": "2026-12-03T12:14:58.155Z"
+      },
+      "reverse-dll-nodes-in-groups_920399": {
+        "difficulty": "Medium",
+        "category": "medium",
+        "language": "Java",
+        "submissionId": 295689389,
+        "date": "2026-12-04T05:24:38.513Z"
       }
     }
   }
