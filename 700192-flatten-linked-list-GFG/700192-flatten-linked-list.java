@@ -13,45 +13,27 @@ class Node {
 
 class Solution {
     public Node flatten(Node root) {
-        // code here
-        if (root==null || root.next ==null){
-            return root;
-        }
-    
-      root.next=flatten(root.next);
-     
-       return merge(root,root.next);
+PriorityQueue<Node> Pq = new PriorityQueue<>((a,b)-> a.data-b.data);
+   for(Node h =root ; h !=null ; h=h.next){
+       Pq.add(h);
+   }
+   
+   Node dummy= new Node(0);
+   Node temp=dummy;
+   
+   while(!Pq.isEmpty()){
+       Node minNode=Pq.poll();
        
-    }
-    
-    //the merge function 
-    Node merge(Node list1, Node list2){
-         Node newNode= new Node(0);
-        Node temp=newNode;
-        
-       while(list1!=null && list2!=null){
+       temp.bottom =minNode;
+       temp=minNode;
+       minNode.next=null;
        
-        if(list1.data<list2.data){
-            temp.bottom =list1;
-            list1=list1.bottom;
-            temp=temp.bottom;
-        }
-        else{
-            temp.bottom =list2;
-            list2=list2.bottom;
-            temp=temp.bottom;
-            
-        }
+       
+       if(minNode.bottom!=null){
+           Pq.add(minNode.bottom); ///so automatically minNode will be updated
        }
-       
-       if(list2!=null){
-           temp.bottom =list2;
-       }
-       if(list1!=null){
-           temp.bottom=list1;
-       }
-       
-       return newNode.bottom;
+   }
+return dummy.bottom;
     }
 }
 
