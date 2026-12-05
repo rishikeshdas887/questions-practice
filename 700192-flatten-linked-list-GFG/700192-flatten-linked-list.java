@@ -17,8 +17,9 @@ class Solution {
         if (root==null || root.next ==null){
             return root;
         }
+    
       root.next=flatten(root.next);
-       
+     
        return merge(root,root.next);
        
     }
