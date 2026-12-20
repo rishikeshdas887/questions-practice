@@ -1,29 +1,22 @@
-import java.util.*;
-
 class Solution {
-
     public void deleteMid(Stack<Integer> s) {
-
-        int k = s.size() / 2;
-
-        solve(s, k);
+        // code here
+        int k =s.size()/2; // find middle of the stack 
+        solve(s,k); // call the recursive function to do the operation 
     }
-
-    void solve(Stack<Integer> s, int k) {
-
-        // Base condition
-        if (k == 0) {
-            s.pop();
-            return;
+    
+    void solve(Stack<Integer> s, int k ){
+        
+        //delete middle of the stakc when found 
+        if(k==0){
+            s.pop(); //delete kro 
+            return ;
         }
-
-        // Temporarily remove top element
-        int temp = s.pop();
-
-        // Recursive call
-        solve(s, k - 1);
-
-        // Restore element
+        
+        int temp=s.pop();
+        //recursive call , means same method ko dobara call kro par 1 decrease kar ke 
+        solve(s,k-1);
+        
         s.push(temp);
     }
 }
